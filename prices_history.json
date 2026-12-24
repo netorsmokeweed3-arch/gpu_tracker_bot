@@ -16,7 +16,7 @@
         "max": 44850
     },
     "Gigabyte GeForce RTX 5060 TI EAGLE MAX OC 16G": {
-        "min": 31229,
+        "min": 30551,
         "max": 44850
     },
     "Zotac GAMING GeForce RTX 5060 Ti 16GB Twin Edge OC White": {
@@ -24,11 +24,11 @@
         "max": 44850
     },
     "INNO3D GeForce RTX 5060 TI 16GB TWIN X2 OC WHITE": {
-        "min": 30358,
+        "min": 30185,
         "max": 44850
     },
     "MSI GeForce RTX 5060 TI 16G GAMING OC": {
         "min": 30576,
-        "max": 44850
+        "max": 44899
     }
 }
