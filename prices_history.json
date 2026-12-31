@@ -1,7 +1,7 @@
 {
     "Palit GeForce RTX 5060 Ti White OC": {
         "min": 30602,
-        "max": 36810
+        "max": 35735
     },
     "Palit GeForce RTX 5060 Ti Infinity 3 OC": {
         "min": 30602,
@@ -12,11 +12,11 @@
         "max": 44870
     },
     "Gigabyte GeForce RTX 5060 TI GAMING OC 16G": {
-        "min": 34919,
+        "min": 38995,
         "max": 44870
     },
     "Gigabyte GeForce RTX 5060 TI EAGLE MAX OC 16G": {
-        "min": 32418,
+        "min": 32318,
         "max": 44870
     },
     "Zotac GAMING GeForce RTX 5060 Ti 16GB Twin Edge OC White": {
